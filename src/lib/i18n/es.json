@@ -1,0 +1,16 @@
+{
+  "common": {
+    "appName": "MichiLog",
+    "loading": "Cargando",
+    "retry": "Intentar de nuevo"
+  },
+  "home": {
+    "eyebrow": "Un diario para sus vidas extraordinarias",
+    "title": "Cada michi tiene una historia. Esta es la suya.",
+    "description": "Un lugar privado para guardar sus momentos, cuidar su bienestar y construir recuerdos juntos."
+  },
+  "errors": {
+    "notFound": "No encontramos esta página.",
+    "unexpected": "Ha ocurrido un error inesperado."
+  }
+}
